@@ -1,0 +1,76 @@
+/* Global reset and base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; }
+body {
+	font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	line-height: 1.5;
+	color: #222;
+	background: linear-gradient(180deg,#fafafa 0%, #f2f6fb 100%);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	padding: 24px;
+}
+
+/* Site container for centered content */
+.container {
+	max-width: 1000px;
+	margin: 0 auto;
+	background: #fff;
+	border-radius: 10px;
+	box-shadow: 0 6px 30px rgba(20,40,80,0.06);
+	overflow: hidden;
+}
+
+/* Navigation */
+nav { background: #0b72f5; color: #fff; }
+nav .nav-inner { display:flex; align-items:center; justify-content:space-between; padding:12px 20px; background:transparent; }
+nav h1 { color: #fff; font-size:18px; }
+nav ul { list-style:none; display:flex; gap:8px; align-items:center; }
+nav ul li { }
+nav a {
+	color: #fff; text-decoration:none; display:inline-block; padding:8px 12px; border-radius:6px; font-weight:600;
+}
+nav a:hover { background: rgba(255,255,255,0.12); }
+
+/* Main content */
+main { padding:28px 20px; }
+h1 { font-size:28px; margin-bottom:10px; color:#08306b; }
+p { margin-bottom:14px; color:#334155; }
+
+/* Simple two-column responsive layout for pages that need it */
+.grid { display:grid; grid-template-columns: 1fr 360px; gap:24px; align-items:start; }
+@media (max-width:880px) { .grid { grid-template-columns: 1fr; } nav .container { flex-direction:column; gap:8px; align-items:flex-start; } }
+
+/* Form styles */
+form { background: #f8fafc; padding:16px; border-radius:8px; border:1px solid #edf2f7; }
+form label { display:block; margin-bottom:6px; font-weight:600; color:#0f172a; }
+form input[type="text"], form input[type="email"], form input[type="password"], form textarea {
+	width:100%; padding:10px 12px; border-radius:6px; border:1px solid #cbd5e1; background:#fff; margin-bottom:12px; font-size:14px;
+}
+form input[type="button"], form input[type="submit"], button {
+	background:#0b72f5; color:#fff; border:none; padding:10px 14px; border-radius:8px; cursor:pointer; font-weight:700;
+}
+form input[type="button"]:hover, button:hover { filter:brightness(0.95); }
+
+/* Footer */
+footer { background:transparent; padding:14px 20px; text-align:center; color:#64748b; font-size:14px; }
+
+/* Utility classes */
+.mt-8 { margin-top:8px; }
+.mb-8 { margin-bottom:8px; }
+
+/* Accessibility & small touches */
+a:focus, button:focus, input:focus { outline:3px solid rgba(11,114,245,0.12); outline-offset:2px; }
+
+/* Make nav links look proper even when HTML structure is imperfect */
+nav a { display:inline-block; }
+
+/* Page-specific helpers */
+.hero { padding:36px 20px; background: linear-gradient(90deg, rgba(11,114,245,0.06), rgba(3,37,96,0.02)); }
+.card { background:#fff; border:1px solid #e6eef8; padding:16px; border-radius:8px; }
+
+/* Small screens spacing */
+@media (max-width:420px) { body { padding:12px; } nav .container { padding:10px; } h1 { font-size:22px; } }
+
+/* End of stylesheet */
+
